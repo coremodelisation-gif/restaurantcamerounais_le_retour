@@ -1,11 +1,24 @@
 LE RETOUR D'AFRIQUE - site web
 
 PAGES
-index.html (accueil), carte.html, mariages.html, reserver.html, acces.html,
+index.html (accueil), carte.html, plats.html et une page plat-....html par plat,
+boissons.html, musique.html, mariages.html, reserver.html, acces.html, avis.html,
 credits.html (auteurs des photos).
 
+VERSION ORDINATEUR ET VERSION ANDROID
+Le site s'adapte à l'écran. Une fois en ligne en https, Chrome sur Android et sur PC
+propose "Installer l'appli" (bouton en haut de page, ou menu de Chrome).
+
+MUSIQUE : js/lecteur.js
+Extraits de 30 secondes fournis par Deezer. La liste, le volume et le démarrage
+automatique (AUTO) se changent en haut du fichier. Les navigateurs bloquent le son
+avant le premier geste : la musique démarre donc au premier clic ou appui.
+
+AVIS : js/avis.js
+Ajoutez-y les vrais avis reçus : étoiles, moyenne et cartes s'affichent seules.
+
 INSTALLATION
-Envoyez tout le contenu de ce dossier (fichiers .html, css, js) à la racine
+Envoyez tout le contenu de ce dossier (tous les fichiers et dossiers) à la racine
 web de votre hébergement (chez Gandi Simple Hosting : le dossier htdocs du site).
 Pour tester sur votre ordinateur, ouvrez index.html dans un navigateur.
 

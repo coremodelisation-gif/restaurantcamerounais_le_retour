@@ -1,0 +1,40 @@
+{
+ "name": "Le Retour d'Afrique",
+ "short_name": "Le Retour",
+ "description": "Restaurant camerounais, Paris 18e : carte, réservation, musique.",
+ "lang": "fr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eae9e8",
+ "theme_color": "#4a2010",
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/icone-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "La carte",
+   "url": "./carte.html"
+  },
+  {
+   "name": "Réserver",
+   "url": "./reserver.html"
+  }
+ ]
+}

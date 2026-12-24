@@ -7,13 +7,19 @@
 <meta name="description" content="Mariages, événements privés et service traiteur camerounais à Paris 18e : réception dans nos locaux ou cuisine livrée pour votre fête.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@500;700;900&display=swap">
 <link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4a2010">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-192.png">
 </head>
 <body>
-<header><div class="in">
-<a class="logo" href="index.html"><i>Le Retour</i>d'Afrique</a>
-<nav aria-label="Navigation"><a href="carte.html">Carte</a><a href="mariages.html" aria-current="page">Mariages</a><a href="reserver.html">Réserver</a><a href="acces.html">Accès</a></nav>
-<button class="bt" id="open-cart" type="button">Commande<span id="n">0</span></button>
-</div></header>
+<div id="lecteur" role="region" aria-label="Musique camerounaise"><div class="in"><span class="l-c"><img id="l-c" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></span>
+<button id="l-r" type="button" aria-label="Titre précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5 9 12l8 7M6 5v14"/></svg></button><button id="l-p" type="button" aria-label="Lancer la musique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7Z"/></svg></button><button id="l-n" type="button" aria-label="Titre suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 5 8 7-8 7M18 5v14"/></svg></button>
+<a class="l-x" href="musique.html"><b id="l-t">Musique du Cameroun</b><span id="l-a">Makossa, bikutsi, afropop</span></a><span class="ond" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+<a id="l-l" class="l-d" href="https://www.deezer.com" target="_blank" rel="noopener">Deezer</a><button class="inst" type="button" hidden>Installer l'appli</button><a class="l-tel" href="tel:+33641022814">06 41 02 28 14</a></div><i id="l-b"></i></div>
+<header><div class="in"><a class="logo" href="index.html"><i>Le Retour</i>d'Afrique</a>
+<nav aria-label="Navigation"><a href="carte.html">Carte</a><a href="plats.html">Nos plats</a><a href="boissons.html">Boissons</a><a href="musique.html">Musique</a><a href="mariages.html" aria-current=page>Mariages</a><a href="reserver.html">Réserver</a><a href="acces.html">Accès</a><a href="avis.html">Avis</a></nav>
+<button class="bt" id="open-cart" type="button">Commande<span id="n">0</span></button></div><div class="frz"></div></header>
 
 <main>
 <section class="in hero go"><div class="stage">
@@ -46,16 +52,18 @@
 <div class="g4"><div class="ca"><figure class="fo" data-f="toghu" data-alt="Étoffe toghu noire brodée de motifs colorés" style="--r:4/3"></figure><h3><span class="sc">Le</span>Toghu</h3><p>Velours noir brodé à la main de motifs vifs. Venu des hautes terres, il habille les grands jours.</p></div>
 <div class="ca"><figure class="fo" data-f="pagnes" data-alt="Pagnes wax colorés pliés" style="--r:4/3"></figure><h3><span class="sc">Le</span>Pagne assorti</h3><p>Familles et amis choisissent le même tissu. D'un regard, on sait qui est venu pour la mariée et qui pour le marié.</p></div>
 <div class="ca"><figure class="fo" data-f="danseurs" data-alt="Danseurs traditionnels du Sud-Cameroun" style="--r:4/3"></figure><h3><span class="sc">La</span>Danse</h3><p>Chaque région a ses pas et ses rythmes. Ici, une danse du Sud qui met le mariage à l'honneur.</p></div>
-<div class="ca"><figure class="fo" data-f="partage" data-alt="Mains partageant une assiette" style="--r:4/3"></figure><h3><span class="sc">Le</span>Partage</h3><p>Offrir la cola ou une première bouchée, c'est souhaiter la bienvenue. Le repas commence par ce geste.</p></div></div></section>
+<div class="ca"><figure class="fo" data-f="partage" data-alt="Offrande de la noix de cola" style="--r:4/3"></figure><h3><span class="sc">Le</span>Partage</h3><p>Offrir la cola ou une première bouchée, c'est souhaiter la bienvenue. Le repas commence par ce geste.</p></div></div></section>
 <div class="wave"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 60C180 0 330 6 520 46S900 112 1120 66 1360 78 1440 60C1620 0 1770 6 1960 46S2340 112 2560 66 2800 78 2880 60V110H0Z"/></svg></div>
 <section class="wb"><div class="in duo" style="padding:10px 0 30px"><div><h2 class="up"><span class="sc">Pour votre devis,</span>dites-nous</h2><dl class="tr2"><div><dt>La date et l'heure</dt><dd>Même approximatives, pour vérifier que nous sommes disponibles.</dd></div><div><dt>Le nombre d'invités</dt><dd>Adultes et enfants, avec une petite marge.</dd></div><div><dt>Le lieu</dt><dd>Dans notre salle, ou ailleurs. Précisez s'il y a une cuisine sur place.</dd></div><div><dt>Vos envies</dt><dd>Les plats qui comptent pour vos familles, les allergies, le budget.</dd></div></dl><div class="acts" style="margin-top:22px"><a class="bt " href="reserver.html#mariage">Écrire ma demande</a></div></div>
-<figure class="fo" data-f="noces" data-alt="Table et sièges des mariés, mariage traditionnel au Cameroun" style="--r:4/3"><figcaption>Table des mariés, Cameroun</figcaption></figure></div></section>
+<figure class="fo" data-f="tablee" data-alt="Plats camerounais à partager" data-x=" des mariés, mariage traditionnel au Cameroun" style="--r:4/3"><figcaption>Une table à partager</figcaption></figure></div></section>
 <div class="wave r"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 50C200 110 380 100 600 54S1000 6 1180 40 1380 34 1440 50C1640 110 1820 100 2040 54S2440 6 2620 40 2820 34 2880 50V0H0Z"/></svg></div>
 <section class="in sec"><h2 class="up"><span class="sc">Vos</span>questions</h2><div class="fq"><details open><summary>Peut-on organiser la réception dans le restaurant ?</summary><p>Oui. Nos locaux peuvent accueillir votre mariage ou votre événement privé. Appelez-nous avec votre nombre d'invités, nous vous dirons ce qui est possible.</p></details><details><summary>Cuisinez-vous pour une fête organisée ailleurs ?</summary><p>Oui, c'est le rôle de notre service traiteur. Indiquez le lieu et l'horaire dans votre demande.</p></details><details><summary>Combien de temps à l'avance faut-il vous contacter ?</summary><p>Le plus tôt possible, surtout pour un samedi de printemps ou d'été. Pour un petit événement, un appel suffit souvent à savoir si la date est libre.</p></details><details><summary>La salle est-elle accessible à tous ?</summary><p>Le restaurant est accessible aux personnes à mobilité réduite et climatisé. Signalez-nous tout besoin particulier.</p></details><details><summary>Comment se passe le paiement ?</summary><p>Le restaurant accepte les espèces, le sans contact, Mastercard, Visa et les cartes de débit. Les modalités d'un événement se fixent avec le devis.</p></details></div></section><section class="in sec fin"><h2 class="up"><span class="sc">Racontez-nous</span>votre fête</h2><p>Quelques lignes suffisent. Nous vous rappelons pour la suite.</p><div class="acts"><a class="bt " href="reserver.html#mariage">Mariage</a><a class="bt w" href="reserver.html#evenement">Événement privé</a><a class="bt w" href="reserver.html#traiteur">Service traiteur</a></div></section>
 </main>
-<footer><div class="in"><p><strong>Paiement</strong><br>Espèces, sans contact, Mastercard, Visa, carte de débit</p><p><strong>E-mail</strong><br><a href="mailto:audril-@hotmail.fr">audril-@hotmail.fr</a></p>
-<details><summary>Mentions légales</summary><p>Restaurant Le Retour d'Afrique, 100 rue Championnet, 75018 Paris. Capital social : 1 000 €. Responsable : Monique Ngameni. Téléphone : +33 6 41 02 28 14. Les informations saisies dans les formulaires servent uniquement à composer votre message ; ce site ne les enregistre sur aucun serveur.</p></details>
-<p><a href="credits.html">Crédits photos</a></p></div></footer>
+<footer><div class="frz"></div><div class="in pied"><div><p class="logo"><i>Le Retour</i>d'Afrique</p><p>Restaurant camerounais<br>100 rue Championnet, 75018 Paris</p><p>Tous les jours, 11 h à 1 h 30</p></div>
+<div><strong>Visiter</strong><a href="carte.html">Carte</a><a href="plats.html">Nos plats</a><a href="boissons.html">Boissons</a><a href="musique.html">Musique</a><a href="mariages.html">Mariages</a><a href="reserver.html">Réserver</a><a href="acces.html">Accès</a><a href="avis.html">Avis</a></div>
+<div><strong>Nous joindre</strong><a href="tel:+33641022814">06 41 02 28 14</a><a href="mailto:audril-@hotmail.fr">audril-@hotmail.fr</a><a href="acces.html">Itinéraire</a><button class="inst bt" type="button" hidden>Installer l'appli</button></div>
+<div><strong>Paiement</strong><p>Espèces, sans contact, Mastercard, Visa, carte de débit</p><a href="credits.html">Crédits photos</a>
+<details><summary>Mentions légales</summary><p>Restaurant Le Retour d'Afrique, 100 rue Championnet, 75018 Paris. Capital social : 1 000 €. Responsable : Monique Ngameni. Téléphone : +33 6 41 02 28 14. Les formulaires servent uniquement à composer votre message ; ce site ne les enregistre sur aucun serveur. La musique et les photos sont chargées depuis Deezer et Wikimedia Commons, qui reçoivent alors votre adresse IP.</p></details></div></div></footer><nav class="bas" aria-label="Navigation rapide"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4Z"/></svg><span>Accueil</span></a><a href="carte.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-3 2-3 9 0 10v8"/></svg><span>Carte</span></a><a href="plats.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-18 0ZM8 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4"/></svg><span>Plats</span></a><a href="reserver.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v14H5ZM5 10h14M9 3v5M15 3v5"/></svg><span>Réserver</span></a><button type="button" data-panier><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.500 12h-11ZM9 8a3 3 0 0 1 6 0"/></svg><span>Commande</span><em class="nb" hidden>0</em></button></nav>
 
 <dialog id="dlg" aria-labelledby="dt"><div class="dg"><div><h2 id="dt">Ma commande</h2><button class="ic" id="x" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
 <div id="ls"></div>
@@ -72,4 +80,7 @@
 
 <script src="js/photos.js"></script>
 <script src="js/script.js"></script>
+<script src="js/avis.js"></script>
+<script src="js/lecteur.js"></script>
+<script src="js/app.js"></script>
 </body></html>
