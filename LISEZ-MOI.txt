@@ -1,0 +1,28 @@
+LE RETOUR D'AFRIQUE - site web
+
+PAGES
+index.html (accueil), carte.html, mariages.html, reserver.html, acces.html,
+credits.html (auteurs des photos).
+
+INSTALLATION
+Envoyez tout le contenu de ce dossier (fichiers .html, css, js) à la racine
+web de votre hébergement (chez Gandi Simple Hosting : le dossier htdocs du site).
+Pour tester sur votre ordinateur, ouvrez index.html dans un navigateur.
+
+MODIFIER
+- Plats et prix : js/script.js, listes SIG (carrousel) et MENU (carte), en haut.
+  Un plat présent dans les deux listes doit garder le même nom et le même prix.
+- Téléphone et e-mail : js/script.js (TEL, MAIL) et dans les pages .html.
+- Couleurs : premières lignes de css/style.css.
+- Photos : js/photos.js. Elles sont chargées depuis Wikimedia Commons (connexion
+  internet nécessaire). Pour vos propres photos, suivez l'explication en haut du fichier.
+
+A VALIDER AVANT LA MISE EN LIGNE
+- Plats, prix, repas composés et idées de buffets : ce sont des exemples.
+- Textes sur les mariages, la livraison et le stationnement : à relire.
+- Mentions légales (bas de chaque page) : ajoutez le SIRET et l'hébergeur.
+- Les formulaires préparent un SMS ou un e-mail que le client envoie lui-même.
+- Les polices viennent de Google Fonts (connexion internet nécessaire).
+- Photos : ce sont des photos d'illustration sous licence libre. Gardez les
+  crédits (page credits.html) (obligation de la licence CC BY-SA) tant que vous les
+  utilisez, ou remplacez-les par les vraies photos du restaurant.

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La carte, Le Retour d'Afrique</title>
+<meta name="description" content="La carte du restaurant camerounais Le Retour d'Afrique : ndolé, eru, mbongo tchobi, poulet DG, poisson braisé, soya, koki, jus de bissap. Commande à emporter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="index.html"><i>Le Retour</i>d'Afrique</a>
+<nav aria-label="Navigation"><a href="carte.html" aria-current="page">Carte</a><a href="mariages.html">Mariages</a><a href="reserver.html">Réserver</a><a href="acces.html">Accès</a></nav>
+<button class="bt" id="open-cart" type="button">Commande<span id="n">0</span></button>
+</div></header>
+
+<main>
+<section class="in hero go"><div class="stage">
+<div class="pl" id="hd" data-p="koki" data-alt="Koki et plantains mûrs"></div>
+<div class="pl s" data-p="plantain" style="--a:-6deg;width:21%;left:3%;top:4%;animation-delay:.5s,-2s"></div>
+<div class="pl s" data-p="accras" style="--a:8deg;width:23%;right:6%;top:3%;animation-delay:.62s,-4s"></div>
+<div class="pl s" data-p="poivre" style="--a:0deg;width:15%;left:30%;top:-1%;animation-delay:.7s,-1s"></div>
+<div class="pl s" data-p="piment" style="--a:-8deg;width:16%;right:0;bottom:20%;animation-delay:.9s,-5s"></div>
+<div class="pl s" data-p="fruits" style="--a:6deg;width:17%;left:0;bottom:16%;animation-delay:.76s,-2.5s"></div>
+</div><div class="txt"><h1 style="font-size:clamp(42px,6vw,78px)"><span class="sc">Toute</span>La carte</h1>
+<div class="bub"><b>Des sauces qui prennent leur temps</b>Feuilles, racines, braises et piment : les classiques du Cameroun, du beignet du matin au poulet DG des grands jours. Ajoutez vos plats, nous préparons.</div><div class="acts"><a class="bt " href="#carte">Choisir mes plats</a><a class="bt w" href="#repas">Laissez-moi vous guider</a></div></div></section><section id="carte" class="in sec">
+<div class="top"><h2 class="up"><span class="sc">Que mange-t-on</span>aujourd'hui ?</h2><p class="note" style="max-width:44ch">Carte et prix proposés à titre d'exemple : le restaurant les confirme à la commande. Allergènes : arachide, poisson et crustacés sont très présents, demandez-nous.</p></div>
+<div class="tabs" role="group" aria-label="Filtrer la carte"></div>
+<div id="menu"></div>
+<p class="note">L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+</section>
+<div class="wave"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 60C180 0 330 6 520 46S900 112 1120 66 1360 78 1440 60C1620 0 1770 6 1960 46S2340 112 2560 66 2800 78 2880 60V110H0Z"/></svg></div>
+<section id="repas" class="wb"><div class="in" style="padding:10px 0 30px"><h2 class="up"><span class="sc">Première visite ?</span>On compose pour vous</h2><p class="lead">Trois repas complets, à prendre tels quels ou à modifier dans votre commande.</p>
+<div class="g3"><div class="ca"><figure class="fo" data-f="ndole" data-alt="Ndolé, crevettes et plantains" style="--r:4/3"></figure><h3><span class="sc">Je découvre</span>Le premier voyage</h3><p style="margin-bottom:0">Le grand classique, avec ce qu'il faut autour.</p><ul class="bu"><li>Beignets haricots</li><li>Ndolé</li><li>Jus de bissap</li></ul><button class="bt" type="button" data-combo="Beignets haricots|Ndolé|Jus de bissap">Ajouter ce repas</button></div>
+<div class="ca"><figure class="fo" data-f="poisson" data-alt="Poisson braisé entier" style="--r:4/3"></figure><h3><span class="sc">Je partage</span>La table de braises</h3><p style="margin-bottom:0">À poser au milieu, pour deux belles faims.</p><ul class="bu"><li>Poisson braisé</li><li>Soya</li><li>Miondo</li><li>Plantains mûrs frits</li><li>Jus de gingembre</li></ul><button class="bt" type="button" data-combo="Poisson braisé|Soya|Miondo|Plantains mûrs frits|Jus de gingembre">Ajouter ce repas</button></div>
+<div class="ca"><figure class="fo" data-f="beignets" data-alt="Beignets, haricots et bouillie" style="--r:4/3"></figure><h3><span class="sc">Je grignote</span>La faim de minuit</h3><p style="margin-bottom:0">Simple, chaud, et servi jusqu'à 1 h 30.</p><ul class="bu"><li>Accras de morue</li><li>Beignets sucrés</li><li>Foléré menthe</li></ul><button class="bt" type="button" data-combo="Accras de morue|Beignets sucrés|Foléré menthe">Ajouter ce repas</button></div></div></div></section>
+<div class="wave r"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 50C200 110 380 100 600 54S1000 6 1180 40 1380 34 1440 50C1640 110 1820 100 2040 54S2440 6 2620 40 2820 34 2880 50V0H0Z"/></svg></div>
+<section id="lexique" class="in sec"><h2 class="up"><span class="sc">Le petit</span>lexique gourmand</h2><p class="lead">Un nom vous intrigue ? Voici de quoi commander comme un habitué.</p><dl class="lx"><div><div class="pl " data-p="ndole"></div><dt>Ndolé</dt><dd>Feuille légèrement amère, lavée puis mijotée avec de la pâte d'arachide. Le plat de toutes les grandes tables.</dd></div><div><div class="pl " data-p="pouletdg"></div><dt>Poulet DG</dt><dd>DG pour « directeur général » : un plat de patron, avec poulet, plantains mûrs et légumes sautés.</dd></div><div><div class="pl " data-p="eru"></div><dt>Eru</dt><dd>Feuilles d'okok coupées en fils et fondues avec des épinards et de l'huile de palme. Spécialité du Sud-Ouest.</dd></div><div><div class="pl " data-p="mbongo"></div><dt>Mbongo tchobi</dt><dd>Sauce noire du pays bassa. Sa couleur vient des épices grillées, pas d'un colorant.</dd></div><div><div class="pl " data-p="achu"></div><dt>Taro sauce jaune</dt><dd>Le taro pilé forme un puits, la sauce jaune se verse au centre. On mange du bord vers le milieu.</dd></div><div><div class="pl " data-p="koki"></div><dt>Koki</dt><dd>Haricots cornille moulus et huile de palme rouge, cuits à la vapeur dans une feuille de bananier.</dd></div><div><div class="pl " data-p="plantain"></div><dt>Plantain</dt><dd>Cousin salé de la banane. Vert, il est ferme ; mûr et frit, il devient presque caramel.</dd></div><div><div class="pl " data-p="poivre"></div><dt>Poivre de Penja</dt><dd>Poivre blanc cultivé sur les terres volcaniques de Penja, au Cameroun. Parfumé, chaud, très long en bouche.</dd></div><div><div class="pl " data-p="gombo"></div><dt>Gombo</dt><dd>Légume vert dont la sauce « file ». C'est cette texture qui enrobe la boule de couscous.</dd></div><div><div class="pl " data-p="bissap"></div><dt>Bissap et foléré</dt><dd>Infusion de fleurs d'hibiscus, servie froide et acidulée. Deux noms pour la même fleur.</dd></div></dl></section>
+<div class="wave"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7a23b" d="M0 60C180 0 330 6 520 46S900 112 1120 66 1360 78 1440 60C1620 0 1770 6 1960 46S2340 112 2560 66 2800 78 2880 60V110H0Z"/></svg></div>
+<section class="orb"><div class="in duo i" style="padding-block:10px 24px"><div><div class="pl spin" data-p="piment" data-alt="Piments rouges" style="max-width:440px;margin:auto"></div></div>
+<div><h2 class="up"><span class="sc">Doux, fort</span>ou très fort ?</h2><p>Les plats arrivent parfumés, pas brûlants : le piment se sert à côté, vert ou rouge. Dites-nous simplement ce que vous aimez.</p><p><strong>Allergies :</strong> l'arachide, le poisson et les crustacés entrent dans beaucoup de recettes, parfois dans le bouillon. Signalez toute allergie avant de commander, par téléphone ou sur place.</p><p><strong>Sans viande ?</strong> Demandez-nous les plats du jour possibles : certaines sauces contiennent du poisson fumé ou des crevettes séchées.</p><a class="bt d" href="tel:+33641022814">06 41 02 28 14</a></div></div></section>
+<div class="wave r"><svg viewBox="0 0 2880 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7a23b" d="M0 50C200 110 380 100 600 54S1000 6 1180 40 1380 34 1440 50C1640 110 1820 100 2040 54S2440 6 2620 40 2820 34 2880 50V0H0Z"/></svg></div>
+<section class="in sec fin"><h2 class="up"><span class="sc">Sur place</span>ou à emporter</h2><p>Nous emballons vos plats, ou nous dressons la table. La livraison est possible, à confirmer avec nous.</p><div class="acts"><a class="bt " href="reserver.html">Réserver une table</a><a class="bt w" href="#carte">Revenir à la carte</a></div></section>
+</main>
+<footer><div class="in"><p><strong>Paiement</strong><br>Espèces, sans contact, Mastercard, Visa, carte de débit</p><p><strong>E-mail</strong><br><a href="mailto:audril-@hotmail.fr">audril-@hotmail.fr</a></p>
+<details><summary>Mentions légales</summary><p>Restaurant Le Retour d'Afrique, 100 rue Championnet, 75018 Paris. Capital social : 1 000 €. Responsable : Monique Ngameni. Téléphone : +33 6 41 02 28 14. Les informations saisies dans les formulaires servent uniquement à composer votre message ; ce site ne les enregistre sur aucun serveur.</p></details>
+<p><a href="credits.html">Crédits photos</a></p></div></footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="dg"><div><h2 id="dt">Ma commande</h2><button class="ic" id="x" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<div id="ls"></div>
+<form id="cf" novalidate>
+<label class="full" for="c-mode">Comment ?<select id="c-mode"><option>À emporter</option><option>Livraison à domicile</option><option>Manger sur place</option></select></label>
+<label class="full" for="c-adr" id="la" hidden>Adresse de livraison<input id="c-adr" autocomplete="street-address"></label>
+<label for="c-nom">Nom<input id="c-nom" autocomplete="name"></label><label for="c-tel">Téléphone<input id="c-tel" type="tel" autocomplete="tel"></label>
+<label for="c-date">Jour<input id="c-date" type="date"></label><label for="c-heure">Heure<input id="c-heure" type="time"></label>
+<label class="full" for="c-pay">Paiement<select id="c-pay"><option>Espèces</option><option>Carte de crédit</option><option>Carte de débit</option></select></label>
+<p class="er full" role="alert"></p><button class="bt full">Préparer ma commande</button><div class="ok full" hidden></div>
+<p class="note full">Rien n'est débité ici. Le restaurant vous contacte pour confirmer les plats, le prix et l'heure.</p>
+</form></div></dialog>
+<div id="toast" role="status"></div>
+
+<script src="js/photos.js"></script>
+<script src="js/script.js"></script>
+</body></html>
