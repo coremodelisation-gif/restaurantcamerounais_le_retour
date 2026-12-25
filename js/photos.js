@@ -7,7 +7,6 @@
 const PHOTOS={
  ndole:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Les_plats_du_Cameroun-10.jpg/1280px-Les_plats_du_Cameroun-10.jpg',w:6016,r:0.6676,x:0.47,y:0.5,d:0.655,k:1},
  pouletdg:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Poulet_GD_%28fried_chicken_with_ripe_plantains_and_mixed_vegetables%29.jpg/1280px-Poulet_GD_%28fried_chicken_with_ripe_plantains_and_mixed_vegetables%29.jpg',w:4032,r:0.7500,x:0.54,y:0.5,d:0.74,k:1},
- poisson:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Le_poisson_brais%C3%A9_aux_frites_de_plantain.jpg/1280px-Le_poisson_brais%C3%A9_aux_frites_de_plantain.jpg',w:9000,r:1.3333,x:0.5,y:0.5,d:0.98,k:1},
  eru:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Les_plats_du_Cameroun-2.jpg/1280px-Les_plats_du_Cameroun-2.jpg',w:6016,r:0.6676,x:0.5,y:0.5,d:0.655,k:1},
  mbongo:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mbongo_Tchobi_%28sauce_noir%29.jpg/960px-Mbongo_Tchobi_%28sauce_noir%29.jpg',w:1080,r:0.7491,x:0.445,y:0.5,d:0.74,k:1},
  soya:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tope_Ayodeji_Asokere_Asokeretope8_%28The_Northern_SUYA_Spot_Collection%29.jpg/1280px-Tope_Ayodeji_Asokere_Asokeretope8_%28The_Northern_SUYA_Spot_Collection%29.jpg',w:4032,r:0.7500,x:0.5,y:0.5,d:0.74,k:1},
@@ -46,7 +45,6 @@ const PHOTOS={
  khati:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Les_plats_du_Cameroun-4.jpg/1280px-Les_plats_du_Cameroun-4.jpg',w:6016,r:0.6676,x:0.37,y:0.5,d:0.655,k:1},
  katikati:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/PLAT_DE_KATI_KATI.jpg/1280px-PLAT_DE_KATI_KATI.jpg',w:6720,r:0.6667,x:0.5,y:0.5,d:0.655,k:1},
  corn:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Plat_de_ma%C3%AFs_avec_haricots_-_sp%C3%A9cialit%C3%A9_de_la_r%C3%A9gion_nord-ouest_du_Cameroun.jpg/960px-Plat_de_ma%C3%AFs_avec_haricots_-_sp%C3%A9cialit%C3%A9_de_la_r%C3%A9gion_nord-ouest_du_Cameroun.jpg',w:1344,r:1.3385,x:0.51,y:0.62,d:0.94,k:1},
- pistache:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/G%C3%A2teaux_de_pistache.jpg/960px-G%C3%A2teaux_de_pistache.jpg',w:1250,r:0.7200,x:0.52,y:0.5,d:0.7,k:1},
  mafe:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sauce_d%27Arachide_02.jpg/960px-Sauce_d%27Arachide_02.jpg',w:3024,r:1.3333,x:0.52,y:0.48,d:0.94,k:1},
  gingembre:{src:'https://upload.wikimedia.org/wikipedia/commons/e/ee/Jus_de_gingembre-2025.jpg',w:810,r:1.3333,x:0.56,y:0.47,d:0.86,k:1},
  folere:{src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_glass_of_hibiscus_tea_03_%28cropped%29.jpg/960px-A_glass_of_hibiscus_tea_03_%28cropped%29.jpg',w:2212,r:1.3657,x:0.5,y:0.47,d:0.96,k:1},
@@ -71,6 +69,9 @@ const PHOTOS={
  topananas:{src:'img/topananas.webp',w:900,r:1,x:.5,y:.5,d:1,k:1},
  toppamplemousse:{src:'img/toppamplemousse.webp',w:900,r:1,x:.5,y:.5,d:1,k:1},
  djino:{src:'img/djino.webp',w:900,r:1,x:.5,y:.5,d:1,k:1},
+ poisson:{src:'img/poisson.webp',w:736,r:1.7772,x:.5,y:0.56,d:1,k:1},
+ pistache:{src:'img/pistache.webp',w:1500,r:0.6667,x:.5,y:0.5,d:0.655,k:1},
+ safou:{src:'img/safou.webp',w:403,r:1.2308,x:.5,y:0.5,d:0.98,k:1},
 };
 function photo(nom,px){
   const p=PHOTOS[nom];if(!/\/\d+px-/.test(p.src))return p.src;
@@ -83,4 +84,4 @@ function assiette(nom,alt='',px=300){
 }
 document.querySelectorAll('.pl[data-p]').forEach(e=>e.innerHTML=assiette(e.dataset.p,e.dataset.alt||'',e.clientWidth||300));
 /* Photos rectangulaires : <figure class="fo" data-f="nom"> */
-document.querySelectorAll('.fo[data-f]').forEach(e=>{const p=PHOTOS[e.dataset.f],b=e.getBoundingClientRect();e.insertAdjacentHTML('afterbegin',`<img src="${photo(e.dataset.f,Math.max(b.width,b.height/p.r)||400)}" alt="${e.dataset.alt||''}" loading="lazy">`)});
+document.querySelectorAll('.fo[data-f]').forEach(e=>{const p=PHOTOS[e.dataset.f],b=e.getBoundingClientRect();e.insertAdjacentHTML('afterbegin',`<img src="${photo(e.dataset.f,Math.max(b.width,b.height/p.r)||400)}" alt="${e.dataset.alt||''}" loading="lazy" style="object-position:${p.x*100}% ${p.y*100}%">`)});
